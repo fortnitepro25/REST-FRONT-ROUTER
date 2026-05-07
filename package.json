@@ -1,0 +1,18 @@
+{
+  "name": "saarres-henry-kilpikonna",
+  "version": "1.0.0",
+  "description": "kilpikonnat tehtävä",
+  "main": "indexREST.js",
+  "scripts": {
+    "start": "node indexREST.js"
+  },
+  "author": "Henry Saarres",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.3"
+  }
+}
